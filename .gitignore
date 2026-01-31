@@ -1,0 +1,7 @@
+# ignore everything by default
+*
+
+# but keep this file and the sxhkd binds
+!.gitignore
+!config/
+!config/sxhkdrc
